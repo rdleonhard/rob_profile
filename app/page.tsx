@@ -140,7 +140,7 @@ const path: { year: string; title: ReactNode; body?: ReactNode; links?: { href: 
   {
     year: "1999–2005",
     title: "West Virginia Army National Guard — Non-Commissioned Officer (E-5), Field Artillery",
-    body: "Deployed December 2003 – March 2005, attached to the 10th Mountain Division: convoy escort in Iraq. The habits of that service — preparation, accountability, calm under load — carry into the practice.",
+    body: "Deployed December 2003 – March 2005, attached to the 10th Mountain Division: convoy escort in Iraq. Two further years in inactive status. The habits of that service — preparation, accountability, calm under load — carry into the practice.",
   },
   { year: "2003", title: "B.F.A.", body: "West Virginia University" },
   {
