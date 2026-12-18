@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#f7f5ef"/>
-  <rect x="2.5" y="2.5" width="59" height="59" fill="none" stroke="#191713" stroke-width="2"/>
-  <text x="30" y="43" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="31" font-weight="600" letter-spacing="-2" fill="#191713" text-anchor="middle">RL</text>
-  <rect x="49" y="31" width="5" height="12" fill="#9e3b27"/>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06070b"/>
+      <stop offset=".55" stop-color="#17132c"/>
+      <stop offset=".76" stop-color="#ff6a3d"/>
+      <stop offset=".78" stop-color="#3a1710"/>
+      <stop offset="1" stop-color="#06070b"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="10" fill="url(#sky)"/>
+  <text x="32" y="39" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="25" letter-spacing="-1" fill="#eceae4">RL</text>
 </svg>

@@ -4,6 +4,17 @@ Source for the responsive professional profile of Robert D. Leonhard, a Pennsylv
 
 **Live site:** [rdleonhard.github.io/rob_profile](https://rdleonhard.github.io/rob_profile/) (deployed automatically from `main` via GitHub Actions). A parallel deployment runs on ChatGPT Sites at [robert-leonhard.ethlawyer.chatgpt.site](https://robert-leonhard.ethlawyer.chatgpt.site).
 
+## Design
+
+The page runs from night to day. The hero and the record sit under a pre-dawn sky; a pinned sunrise scrubs with the scroll position; what was built and written sits in daylight.
+
+- `app/components/Sky.tsx` — the WebGL sky (one fragment shader, two instances). Without WebGL the hero and the sunrise fall back to CSS gradients; with reduced motion the sky renders still frames.
+- `app/components/ChainTicker.tsx` — reads the latest Ethereum block from a public RPC node (`ethereum-rpc.publicnode.com`) in the visitor's browser and hides itself if the request fails.
+- `app/components/CommandPalette.tsx` — the ⌘K index.
+- `public/og-card.png` is a 1200×630 capture of the hero; regenerate it if the hero changes.
+
+The previous paper design is preserved at the `on-the-record-v1` tag.
+
 ## Stack
 
 - React and TypeScript

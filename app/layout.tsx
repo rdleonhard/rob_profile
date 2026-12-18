@@ -1,17 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import { Source_Serif_4, IBM_Plex_Mono } from "next/font/google";
+import { Archivo, Instrument_Serif, Martian_Mono } from "next/font/google";
 import "./globals.css";
 
-const serif = Source_Serif_4({
-  variable: "--font-serif",
+const sans = Archivo({
+  variable: "--font-sans",
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  axes: ["wdth"],
 });
 
-const mono = IBM_Plex_Mono({
+const mono = Martian_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
-  weight: ["400", "500"],
+  axes: ["wdth"],
+});
+
+const serif = Instrument_Serif({
+  variable: "--font-serif",
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
 });
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -62,7 +69,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f7f5ef",
+  themeColor: "#06070b",
 };
 
 const personJsonLd = {
@@ -125,7 +132,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${serif.variable} ${mono.variable} antialiased`}>
+      <body className={`${sans.variable} ${mono.variable} ${serif.variable} antialiased`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
