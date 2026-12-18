@@ -137,12 +137,12 @@ const citedIn = [
 ];
 
 const path: { year: string; title: ReactNode; body?: ReactNode; links?: { href: string; label: string }[] }[] = [
-  { year: "2003", title: "B.F.A.", body: "West Virginia University" },
   {
-    year: "2004–05",
-    title: "Non-Commissioned Officer (E-5), Field Artillery, United States Army",
-    body: "Convoy escort, with a one-year deployment to Iraq. The habits of that service — preparation, accountability, calm under load — carry into the practice.",
+    year: "1999–2005",
+    title: "West Virginia Army National Guard — Non-Commissioned Officer (E-5), Field Artillery",
+    body: "Deployed December 2003 – March 2005, attached to the 10th Mountain Division: convoy escort in Iraq. The habits of that service — preparation, accountability, calm under load — carry into the practice.",
   },
+  { year: "2003", title: "B.F.A.", body: "West Virginia University" },
   {
     year: "2005",
     title: "On the podium behind President George W. Bush",
